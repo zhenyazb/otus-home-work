@@ -14,7 +14,7 @@ function sumNumbers(digits) {
     if (digits.length === 3) {
         return Number(digits[0]) + Number(digits[1]) + Number(digits[2]);
     }
-    else { console.log('Length of the number is not 3') }
+    else { console.log('Length of the number is not 3'); }
 }
 
 console.log('Sum of 3 and 4 is', sum(3, 4));

@@ -8,8 +8,8 @@ function sumNumbersOfRange(first, last) {
 
 function showMultTable(num) {
     for (let i = 1; i <= 10; i++) {
-        let expression = num * i;
-        console.log(`${num} x ${i} = ${expression}`)
+        const expression = num * i;
+        console.log(`${num} x ${i} = ${expression}`);
     }
 }
 
@@ -34,5 +34,5 @@ console.log('Sum from 50 to 100 is', sumNumbersOfRange(50, 100));
 
 console.log('Multiplication talbe for 7', showMultTable(7));
 
-const number = prompt('Enter the number:')
+const number = prompt('Enter the number:');
 console.log(`Average of odd numbers from 1 to ${number} is`, averageOfOdd(number));
