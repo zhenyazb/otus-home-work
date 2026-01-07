@@ -1,29 +1,24 @@
-const input = document.getElementById('inputText');
-const button = document.getElementById('addButton');
+export function addParagraph(el) {
+    el.innerHTML =
+        "<input/><button hidden>Add</button><p>1</p><p>2</p><p>3</p>";
 
-input.addEventListener('input', () => manageButton(input, button));
-button.addEventListener('click', () => addParagraph(input));
+    const input = el.querySelector('input');
+    const button = el.querySelector('button');
 
-function manageButton(input, button) {
+    input.addEventListener("input", () => {
+        button.hidden = !input.value;
+    });
 
-    if (input.value.trim() === '') {
-        button.hidden = true;
-    } else {
-        button.hidden = false;
-    }
-}
+    button.addEventListener("click", () => {
+        const paragraph = document.createElement("p");
+        paragraph.innerHTML = input.value;
+        el.appendChild(paragraph);
+        input.value = '';
 
-function addParagraph(input) {
-
-    const paragraph = document.createElement('p');
-    paragraph.textContent = input.value;
-
-    const article = document.getElementById('article');
-    article.appendChild(paragraph);
-    input.value = '';
-
-    const paragraphs = document.querySelectorAll('p');
-    if (paragraphs.length > 5) {
-        paragraphs[0].remove();
-    }
+        const paragraphs = el.querySelectorAll("p");
+        if (paragraphs.length > 5) {
+            console.log(paragraphs[3]);
+            paragraphs[0].remove();
+        }
+    });
 }
