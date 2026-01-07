@@ -1,9 +1,10 @@
+/* eslint-disable no-unused-vars */
 function diff(a, b) {
     return a > b ? a - b : b - a;
 }
 
 function isWord(str) {
-    const newStr = str.split('').find((el) => el === ' ')
+    const newStr = str.split('').find((el) => el === ' ');
     return newStr !== ' ';
 }
 

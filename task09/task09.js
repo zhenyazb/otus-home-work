@@ -1,5 +1,5 @@
 function isRightTriangle(a, b, c) {
-    let arr = [a, b, c].sort((a, b) => b - a);
+    const arr = [a, b, c].sort((a, b) => b - a);
     return arr[0] === Math.sqrt(Math.pow(arr[1], 2) + Math.pow(arr[2], 2));
 }
 
@@ -19,7 +19,7 @@ function getRoots(a, b, c) {
         return [root1, root2];
     } else if (d === 0) {
         return -b / 2 * a;
-    } else { return 'No real roots' }
+    } else { return 'No real roots'; }
 }
 
 console.log(isRightTriangle(3, 5, 4));

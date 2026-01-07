@@ -40,11 +40,11 @@ function getYangest(birthOne, birthTwo) {
     } else if (timeStampOne < timeStampTwo) {
         return 'Второй моложе';
     }
-    else { return 'Они одного возраста' }
+    else { return 'Они одного возраста'; }
 
 }
 
-const dateString = prompt('Введите дату в формате ДД.ММ.ГГГГ')
+const dateString = prompt('Введите дату в формате ДД.ММ.ГГГГ');
 console.log(getDayOfWeek(dateString));
 
 console.log('С начала дня прошло ', getPassedSeconds(), 'секунд');
